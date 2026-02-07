@@ -4,17 +4,17 @@
 พร้อมทั้งฟังค์ชันที่สะดวกสบายและดูได้อย่างง่าย
 
 ---------------------------------------------------
-# หน้าตา UI
+# Splash Screen และ UI
 <div align='center'>
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/2680b645-6bb7-463d-9e55-60e42a38dac2" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/054ee813-42e1-4684-84e0-4be1d78223e3" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/07dfcfb5-cef0-4ef6-b14c-bb1ecfc930e8" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/291a6f16-1d25-481a-b9f6-376d99a29c45" />
 </div>
 
 ---------------------------------------------------
-# หน้าตาการเพิ่มข้อมูลและสรุป
+# หน้าต่างการเพิ่มข้อมูลและสรุปยอด
 <div align='center'>
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/7aeb840d-58c9-4285-a5f6-a1dc22b98834" />
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/8f96c025-c0d0-47b1-9fd2-62c718a873ef" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/e5aa4b04-ece8-435a-ad70-867789a30ecf" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/6214cc08-e247-4611-b389-681921b97b03" />
 </div>
 
 ---------------------------------------------------
